@@ -1,6 +1,6 @@
 # Browser Camera App 📷
 
-A lightweight, responsive web application that accesses a device's webcam directly in the browser and captures live photo snapshots using pure HTML5, CSS3, and vanilla JavaScript.
+A responsive web application that accesses a device's webcam directly in the browser and captures live photo snapshots using pure HTML5, CSS3, and vanilla JavaScript.
 
 ## ✨ Features
 
