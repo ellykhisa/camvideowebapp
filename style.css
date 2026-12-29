@@ -4,7 +4,8 @@ body {
   color: white;
   display: flex;
   justify-content: center;
-  padding-top: 40px;
+  padding: 30px 15px;
+  margin: 0;
 }
 
 .camera-container {
@@ -12,24 +13,29 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 15px;
+  width: 100%;
+  max-width: 720px;
 }
 
-video, img {
-  width: 320px;
-  height: 240px;
+#video {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  aspect-ratio: 4 / 3;
   border: 2px solid white;
   border-radius: 8px;
   background-color: dimgray;
   object-fit: cover;
 }
 
-/* Hide the canvas element; we only use it to draw the snapshot */
 canvas {
   display: none;
 }
 
 .controls {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 10px;
 }
 
@@ -40,8 +46,85 @@ button {
   border: none;
   border-radius: 5px;
   cursor: pointer;
+  font-weight: bold;
 }
 
-button:hover {
+button:hover:not(:disabled) {
   background-color: royalblue;
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+#recordBtn.recording {
+  background-color: crimson;
+}
+
+#stopBtn:not(:disabled) {
+  background-color: orangered;
+}
+
+.gallery-section {
+  width: 100%;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.media-card {
+  background-color: darkslategray;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 240px;
+}
+
+.media-card img,
+.media-card video {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.download-link {
+  color: white;
+  background-color: seagreen;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.download-link:hover {
+  background-color: forestgreen;
+
+  .card-actions {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  justify-content: center;
+}
+
+.delete-btn {
+  background-color: crimson;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background-color: firebrick;
+}
 }
